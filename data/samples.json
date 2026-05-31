@@ -1,0 +1,14 @@
+[
+  {
+    "text": "Hi, this is Maria Lopez from Acme Roofing. Our website is down and we're losing leads - can someone call me ASAP at maria@acmeroofing.com?",
+    "expected": { "name": "Maria Lopez", "company": "Acme Roofing", "email": "maria@acmeroofing.com", "intent": "support", "urgency": "high" }
+  },
+  {
+    "text": "Hello, I'd love a quote for a new marketing website. No rush. You can reach me at john.diaz@gmail.com. Thanks, John",
+    "expected": { "name": "John Diaz", "company": null, "email": "john.diaz@gmail.com", "intent": "sales", "urgency": "low" }
+  },
+  {
+    "text": "Following up on invoice #4521 - it still hasn't been paid. Please sort this out today. - Priya, Finance @ Northwind Ltd (priya@northwind.co)",
+    "expected": { "name": "Priya", "company": "Northwind Ltd", "email": "priya@northwind.co", "intent": "billing", "urgency": "high" }
+  }
+]
